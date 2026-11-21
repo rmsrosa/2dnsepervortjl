@@ -328,23 +328,23 @@ Planned FFTW with EXHAUSTIVE |    5      5  0.0s</code></pre>
     w &#61; copy&#40;&#36;vort&#41;
 &#41;;</code></pre>
 <pre><code class="language-julia">&#91; Info: FFTW no plan
-  66.739 μs &#40;12 allocations: 164.82 KiB&#41;
+  65.637 μs &#40;12 allocations: 164.82 KiB&#41;
 &#91; Info: FFTW plan with ESTIMATE
-  67.620 μs &#40;3 allocations: 164.34 KiB&#41;
+  66.078 μs &#40;3 allocations: 164.34 KiB&#41;
 &#91; Info: FFTW plan with ESTIMATE and mul&#33;
-  65.146 μs &#40;0 allocations: 0 bytes&#41;
+  63.734 μs &#40;0 allocations: 0 bytes&#41;
 &#91; Info: FFTW plan with MEASURE
-  40.169 μs &#40;3 allocations: 164.34 KiB&#41;
+  41.351 μs &#40;3 allocations: 164.34 KiB&#41;
 &#91; Info: FFTW plan with MEASURE and mul&#33;
-  35.142 μs &#40;0 allocations: 0 bytes&#41;
+  37.255 μs &#40;0 allocations: 0 bytes&#41;
 &#91; Info: FFTW plan with PATIENT
-  38.056 μs &#40;3 allocations: 164.34 KiB&#41;
+  44.486 μs &#40;3 allocations: 164.34 KiB&#41;
 &#91; Info: FFTW plan with PATIENT and mul&#33;
-  34.641 μs &#40;0 allocations: 0 bytes&#41;
+  34.702 μs &#40;0 allocations: 0 bytes&#41;
 &#91; Info: FFTW plan with EXHAUSTIVE
-  37.976 μs &#40;3 allocations: 164.34 KiB&#41;
+  39.699 μs &#40;3 allocations: 164.34 KiB&#41;
 &#91; Info: FFTW plan with EXHAUSTIVE and mul&#33;
-  34.922 μs &#40;0 allocations: 0 bytes&#41;</code></pre>
+  34.591 μs &#40;0 allocations: 0 bytes&#41;</code></pre>
 <h2 id="direct_and_inverse_transforms"><a href="#direct_and_inverse_transforms" class="header-anchor">Direct and inverse transforms</a></h2>
 <p>Here we compare the timings between direct and inverse transforms. We restrict this to using <code>mul&#33;</code>, since this is what we will use at the end. <strong>Notice the direct transform is slightly faster than the inverse transform.</strong></p>
 <p>Only one note of <strong>warning:</strong> when using <code>mul&#33;</code> with an inverse transform plan, the last argument may mutate. Type <code>@edit mul&#33;&#40;vort, plan_inv_estimate.p, vort_hat&#41;</code> to see where this happens.</p>
@@ -396,17 +396,17 @@ Planned FFTW with EXHAUSTIVE |    5      5  0.0s</code></pre>
     w_hat &#61; copy&#40;&#36;vort_hat&#41;
 &#41;;</code></pre>
 <pre><code class="language-julia">&#91; Info: Direct and inverse FFTW plan with ESTIMATE and mul&#33;
-  64.495 μs &#40;0 allocations: 0 bytes&#41;
-  68.461 μs &#40;0 allocations: 0 bytes&#41;
+  65.237 μs &#40;0 allocations: 0 bytes&#41;
+  68.742 μs &#40;0 allocations: 0 bytes&#41;
 &#91; Info: Direct and inverse FFTW plan with MEASURE and mul&#33;
-  35.282 μs &#40;0 allocations: 0 bytes&#41;
-  37.646 μs &#40;0 allocations: 0 bytes&#41;
+  36.904 μs &#40;0 allocations: 0 bytes&#41;
+  36.584 μs &#40;0 allocations: 0 bytes&#41;
 &#91; Info: Direct and inverse FFTW plan with PATIENT and mul&#33;
-  34.722 μs &#40;0 allocations: 0 bytes&#41;
-  36.905 μs &#40;0 allocations: 0 bytes&#41;
+  34.521 μs &#40;0 allocations: 0 bytes&#41;
+  35.763 μs &#40;0 allocations: 0 bytes&#41;
 &#91; Info: Direct and inverse FFTW plan with EXHAUSTIVE and mul&#33;
-  34.882 μs &#40;0 allocations: 0 bytes&#41;
-  36.604 μs &#40;0 allocations: 0 bytes&#41;</code></pre>
+  34.471 μs &#40;0 allocations: 0 bytes&#41;
+  35.914 μs &#40;0 allocations: 0 bytes&#41;</code></pre>
 
     <div class="navbar">
     <p id="nav">
@@ -430,7 +430,7 @@ Planned FFTW with EXHAUSTIVE |    5      5  0.0s</code></pre>
         </div>
     
 
-    Last modified: November 20, 2026. Built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a>, using the <a href="https://github.com/rmsrosa/booksjl-franklin-template">Book Template</a>.
+    Last modified: November 21, 2026. Built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a>, using the <a href="https://github.com/rmsrosa/booksjl-franklin-template">Book Template</a>.
 </div><!-- CONTENT ENDS HERE -->
 
       </div> <!-- .books-content -->
